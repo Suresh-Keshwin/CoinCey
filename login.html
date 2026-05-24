@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CoinCey</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <div class="login-page">
+    <div class="login-container">
+      <!-- Brand Panel -->
+      <div class="login-brand">
+        <h1><i class="fa-solid fa-coins"></i> CoinCey</h1>
+        <p>Smart Budgeting for Everyday Sri Lankans. Manage your money in Sri Lankan Rupees.</p>
+        <div class="login-brand-features">
+          <div class="login-brand-feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Your data stays on your device</span>
+          </div>
+          <div class="login-brand-feature">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Track income, expenses & savings</span>
+          </div>
+          <div class="login-brand-feature">
+            <i class="fa-solid fa-bell"></i>
+            <span>Budget alerts & notifications</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Login Form -->
+      <div class="login-form-section">
+        <h2>Welcome Back!</h2>
+        <p>Sign in to access your CoinCey dashboard</p>
+
+        <form id="loginForm">
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input type="email" id="email" class="form-input" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="password">Password</label>
+            <input type="password" id="password" class="form-input" placeholder="Enter your password" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-solid fa-right-to-bracket"></i> Sign In
+          </button>
+        </form>
+
+        <div class="login-divider">or continue without account</div>
+
+        <a href="dashboard.html" class="btn btn-secondary" style="width: 100%;">
+          <i class="fa-solid fa-arrow-right"></i> Continue as Guest
+        </a>
+
+        <p class="login-footer-text">
+          Don't have an account? <a href="dashboard.html">Get started free</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script>
+    // Simple login UI - redirects to dashboard (no real auth)
+    document.getElementById('loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const data = getData();
+      data.user = { name: email.split('@')[0], email: email };
+      saveData(data);
+      showToast('Welcome back! Redirecting...', 'success');
+      setTimeout(() => window.location.href = 'dashboard.html', 1000);
+    });
+  </script>
+</body>
+</html>

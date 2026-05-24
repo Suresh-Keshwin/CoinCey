@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics - CoinCey</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon"><i class="fa-solid fa-coins"></i></div>
+        <div class="sidebar-logo-text"><h2>CoinCey</h2><span>Smart Budgeting</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <p class="nav-section-title">Main Menu</p>
+        <a href="dashboard.html" class="nav-link"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+        <a href="transactions.html" class="nav-link"><i class="fa-solid fa-exchange-alt"></i> Transactions</a>
+        <a href="budget.html" class="nav-link"><i class="fa-solid fa-wallet"></i> Budget Planner</a>
+        <a href="savings.html" class="nav-link"><i class="fa-solid fa-piggy-bank"></i> Savings Goals</a>
+        <a href="analytics.html" class="nav-link"><i class="fa-solid fa-chart-bar"></i> Analytics</a>
+        <p class="nav-section-title">Other</p>
+        <a href="about.html" class="nav-link"><i class="fa-solid fa-info-circle"></i> About</a>
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-home"></i> Home</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="theme-toggle" id="themeToggle">
+          <span class="theme-toggle-label"><i class="fa-solid fa-sun"></i> Dark Mode</span>
+          <div class="theme-switch"></div>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div class="page-header-left">
+          <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+          <div>
+            <h1>Analytics</h1>
+            <p>Visualize your spending patterns</p>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-body">
+        <div class="analytics-summary">
+          <div class="summary-item">
+            <span>Total Income</span>
+            <strong id="analyticsIncome" style="color: var(--income-color);">Rs. 0</strong>
+          </div>
+          <div class="summary-item">
+            <span>Total Expenses</span>
+            <strong id="analyticsExpenses" style="color: var(--expense-color);">Rs. 0</strong>
+          </div>
+          <div class="summary-item">
+            <span>This Month</span>
+            <strong id="analyticsMonthExpenses" style="color: var(--primary);">Rs. 0</strong>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Expenses by Category</h3>
+                <p class="card-subtitle">Where your money goes</p>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="expensePieChart"></canvas>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Monthly Spending</h3>
+                <p class="card-subtitle">Last 6 months trend</p>
+              </div>
+            </div>
+            <div class="chart-container">
+              <canvas id="monthlyBarChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px;">
+          <h3 class="card-title" style="margin-bottom: 20px;">Top Spending Categories</h3>
+          <div id="topCategories"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/analytics.js"></script>
+</body>
+</html>

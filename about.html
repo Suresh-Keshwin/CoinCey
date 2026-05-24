@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - CoinCey</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <div class="sidebar-logo-icon"><i class="fa-solid fa-coins"></i></div>
+        <div class="sidebar-logo-text"><h2>CoinCey</h2><span>Smart Budgeting</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <p class="nav-section-title">Main Menu</p>
+        <a href="dashboard.html" class="nav-link"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+        <a href="transactions.html" class="nav-link"><i class="fa-solid fa-exchange-alt"></i> Transactions</a>
+        <a href="budget.html" class="nav-link"><i class="fa-solid fa-wallet"></i> Budget Planner</a>
+        <a href="savings.html" class="nav-link"><i class="fa-solid fa-piggy-bank"></i> Savings Goals</a>
+        <a href="analytics.html" class="nav-link"><i class="fa-solid fa-chart-bar"></i> Analytics</a>
+        <p class="nav-section-title">Other</p>
+        <a href="about.html" class="nav-link"><i class="fa-solid fa-info-circle"></i> About</a>
+        <a href="index.html" class="nav-link"><i class="fa-solid fa-home"></i> Home</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="theme-toggle" id="themeToggle">
+          <span class="theme-toggle-label"><i class="fa-solid fa-sun"></i> Dark Mode</span>
+          <div class="theme-switch"></div>
+        </div>
+      </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <main class="main-content">
+      <header class="page-header">
+        <div class="page-header-left">
+          <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+          <div>
+            <h1>About CoinCey</h1>
+            <p>Learn about this project</p>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-body">
+        <div class="about-hero">
+          <div class="landing-logo" style="justify-content: center; margin-bottom: 20px; font-size: 2rem;">
+            <div class="landing-logo-icon"><i class="fa-solid fa-coins"></i></div>
+            CoinCey
+          </div>
+          <h2>Smart Budgeting for Everyday Sri Lankans</h2>
+          <p>CoinCey is a free, beginner-friendly personal finance web app built for Sri Lankans. Track your income and expenses in LKR, set monthly budgets, create savings goals, and visualize your spending — all stored safely on your device.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>Our Mission</h3>
+            <p>To help everyday Sri Lankans take control of their finances with simple, accessible tools. Whether you're a student, professional, or freelancer, CoinCey makes budgeting easy.</p>
+          </div>
+          <div class="card about-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Privacy First</h3>
+            <p>All your data is stored locally in your browser using localStorage. Nothing is sent to any server. Your financial information stays on your device.</p>
+          </div>
+          <div class="card about-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Built for Learning</h3>
+            <p>CoinCey is written with clean, commented code that's easy to understand and modify. Perfect for beginners learning HTML, CSS, and JavaScript in VS Code.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Chart.js</span>
+              <span class="tech-tag">localStorage</span>
+            </div>
+          </div>
+          <div class="card about-card">
+            <i class="fa-solid fa-flag"></i>
+            <h3>Made for Sri Lanka</h3>
+            <p>Designed with Sri Lankan Rupees (LKR) in mind. Categories like transport, bills, and education reflect everyday Sri Lankan spending habits.</p>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 24px; text-align: center; padding: 40px;">
+          <h3 style="margin-bottom: 12px;">Ready to start?</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 24px;">Open the dashboard and explore with sample demo data.</p>
+          <a href="dashboard.html" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> Go to Dashboard
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

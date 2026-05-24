@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CoinCey - Smart Budgeting for Everyday Sri Lankans</title>
+  <meta name="description" content="CoinCey helps Sri Lankans manage income, expenses, savings, and monthly budgets in LKR.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="landing-nav">
+    <div class="container">
+      <a href="index.html" class="landing-logo">
+        <div class="landing-logo-icon"><i class="fa-solid fa-coins"></i></div>
+        CoinCey
+      </a>
+      <div class="landing-nav-links">
+        <a href="#features">Features</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="landing-nav-actions">
+        <button class="btn-icon" id="landingThemeToggle" title="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-ghost" style="color: var(--text-secondary); font-weight: 600;">Login</a>
+        <a href="dashboard.html" class="btn btn-primary">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-flag"></i> Made for Sri Lanka 🇱🇰
+        </div>
+        <h1>Smart Budgeting for <span>Everyday Sri Lankans</span></h1>
+        <p>Take control of your finances with CoinCey. Track income, manage expenses, set savings goals, and plan your monthly budget — all in Sri Lankan Rupees.</p>
+        <div class="hero-actions">
+          <a href="dashboard.html" class="btn btn-primary">
+            <i class="fa-solid fa-rocket"></i> Start Budgeting Free
+          </a>
+          <a href="#features" class="btn btn-secondary">
+            <i class="fa-solid fa-circle-play"></i> Learn More
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <h3>100%</h3>
+            <p>Free to Use</p>
+          </div>
+          <div class="hero-stat">
+            <h3>LKR</h3>
+            <p>Sri Lankan Rupees</p>
+          </div>
+          <div class="hero-stat">
+            <h3>Local</h3>
+            <p>Data Stays on Device</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero-visual">
+        <div class="hero-floating-badge top">
+          <i class="fa-solid fa-arrow-trend-up" style="color: var(--income-color);"></i>
+          +Rs. 25,000 Income
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div>
+              <div class="hero-card-label">Total Balance</div>
+              <div class="hero-card-balance">Rs. 45,200.00</div>
+            </div>
+            <i class="fa-solid fa-wallet" style="font-size: 1.5rem; color: var(--primary);"></i>
+          </div>
+          <div class="hero-mini-stats">
+            <div class="hero-mini-stat income">
+              <span>Income</span>
+              <strong>Rs. 85,000</strong>
+            </div>
+            <div class="hero-mini-stat expense">
+              <span>Expenses</span>
+              <strong>Rs. 39,800</strong>
+            </div>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 66%;"></div>
+          </div>
+          <div class="progress-label">
+            <span>Monthly Budget</span>
+            <span>66% used</span>
+          </div>
+        </div>
+        <div class="hero-floating-badge bottom">
+          <i class="fa-solid fa-piggy-bank" style="color: var(--savings-color);"></i>
+          Rs. 150K Saved
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Everything You Need to Manage Money</h2>
+        <p>CoinCey gives you powerful tools to track, plan, and grow your finances — designed for Sri Lankan lifestyles.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chart-pie"></i></div>
+          <h3>Smart Dashboard</h3>
+          <p>See your balance, income, expenses, and savings at a glance with animated counters and budget progress.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-exchange-alt"></i></div>
+          <h3>Track Transactions</h3>
+          <p>Add income and expenses with categories like Food, Transport, Bills, and more. Search and filter easily.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-wallet"></i></div>
+          <h3>Budget Planner</h3>
+          <p>Set your monthly budget in LKR and get alerts when you're approaching or exceeding your limit.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-piggy-bank"></i></div>
+          <h3>Savings Goals</h3>
+          <p>Create goals like a new laptop or vacation. Track progress with visual progress bars.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-chart-bar"></i></div>
+          <h3>Analytics & Charts</h3>
+          <p>Visualize spending with pie and bar charts powered by Chart.js. Understand where your money goes.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-file-export"></i></div>
+          <h3>Export to CSV</h3>
+          <p>Download your transaction history as a CSV file for records, tax filing, or sharing with your accountant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Take Control of Your Finances?</h2>
+      <p>Join thousands of Sri Lankans who are budgeting smarter with CoinCey.</p>
+      <a href="dashboard.html" class="btn btn-primary btn-lg">
+        <i class="fa-solid fa-arrow-right"></i> Open Dashboard
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="landing-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="landing-logo">
+            <div class="landing-logo-icon"><i class="fa-solid fa-coins"></i></div>
+            CoinCey
+          </a>
+          <p>Smart Budgeting for Everyday Sri Lankans. Track your money in LKR, set goals, and build better financial habits.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Pages</h4>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="transactions.html">Transactions</a>
+          <a href="budget.html">Budget Planner</a>
+          <a href="savings.html">Savings Goals</a>
+        </div>
+        <div class="footer-links">
+          <h4>More</h4>
+          <a href="analytics.html">Analytics</a>
+          <a href="about.html">About</a>
+          <a href="login.html">Login</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CoinCey. Built with HTML, CSS & JavaScript. All data stored locally on your device.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/demo-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
